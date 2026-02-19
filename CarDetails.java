@@ -21,6 +21,7 @@ class Car{
         System.out.println("Enter model of the car and its manufacturing year:");
         model = gb.nextLine();
         year = gb.nextInt();
+        gb.close();
     }
 
     void displayDetails(){
